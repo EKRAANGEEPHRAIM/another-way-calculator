@@ -19,7 +19,7 @@ export class CalculatorDisplay implements OnChanges {
 
 ngOnChanges(changes: SimpleChanges) {
   let result = 0;
-
+// I use "switch" because there are many cases to handle.
   switch (this.op) {
 
       case '+': result = this.nb1 + this.nb2; break;
@@ -34,7 +34,7 @@ ngOnChanges(changes: SimpleChanges) {
 }
 
 
-this.resultEvent.emit(result);
+this.resultEvent.emit(result); // to emit the result
 }
 
 
