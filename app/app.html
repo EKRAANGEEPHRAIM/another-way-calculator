@@ -1,0 +1,18 @@
+<h2>Calculatrice</h2>
+
+    <input type="number" [(ngModel)]="a">
+    <input type="number" [(ngModel)]="b">
+
+    <button (click)="operation = '+'">+</button>
+    <button (click)="operation = '-'">-</button>
+    <button (click)="operation = '*'">*</button>
+    <button (click)="operation = '/'">/</button>
+
+    <app-calculator-display
+      [nb1]="a"
+      [nb2]="b"
+      [op]="operation"
+      (resultEvent)="result = $event"
+    />
+
+    <h3>Résultat : {{ result }}</h3>
